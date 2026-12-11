@@ -1,0 +1,27 @@
+JLer Toolbox v4.0 — verification in Linux container
+
+Ran successfully:
+- self_test.py: seven original processing modules, quiz import/export and images.
+- self_test_v2.py: word formatting, CRUD scaffold generation, docs, cleaner,
+  local HTTP, English OCR, video, launcher validation/mocked command.
+- self_test_v3.py: CSV/JSON quiz, PDF compression/render, Excel stats,
+  source ZIP and path-traversal rejection, image resize, video 720p, reports,
+  Maven wrapper mock and Python 3.8 grammar.
+- self_test_smart_pdf.py with supplied practice PDF: 225 questions, all four
+  options, 225 answers matching source markers, 68 image-linked questions,
+  22 distinct assets. Synthetic color/bold/highlight/underline/conflict cases pass.
+  Not a factual verification of source answers.
+- self_test_interview.py and self_test_voice.py: offline session/export,
+  mocked online AI, mocked recording/STT/TTS.
+- self_test_v4.py: 7 Word style fixtures, PDF text/page metadata, Excel
+  duplicate toggle, BMP, A4, reports, interview review, workspace history.
+- xvfb self_test_v4_ui.py: favorites/filter, 16 embedded module screens,
+  Quiz launch command mocked, activity screen.
+- xvfb self_test_interview_ui.py and self_test_voice_ui.py: text session and
+  mocked voice interview UI.
+
+Not verified: real Windows runtime / build, actual Python 3.8 runtime,
+physical microphone and speaker, real API requests, Vietnamese OCR,
+Java compilation, external EXE launch and real developer projects.
+New video volume and timeout UI settings were added, but no dedicated
+end-to-end audio-volume measurement or timeout failure test was run.

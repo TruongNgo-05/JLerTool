@@ -1,0 +1,20 @@
+JLer Toolbox v2.0 - local Linux logic tests
+PASS quiz: DOCX, PDF, XLSX, TXT; duplicate, missing answer, image, export JSON/JS/TXT 4 3
+PASS PDF Gộp PDF
+PASS PDF Tách từng trang
+PASS PDF Trích ảnh nhúng
+PASS Image Studio
+PASS Duplicate Finder
+PASS Disk Analyzer
+PASS Source Analyzer
+PASS Excel Cleaner
+PASS Word Formatter
+PASS Database Generator: 2 tables, 8 Java files (not compiled)
+PASS Documentation Generator
+PASS Project Cleaner: original unchanged
+PASS API Tester: local HTTP fixture
+PASS OCR: English sample (Vietnamese not tested)
+PASS Video Factory: 1 second, 1080x1920, no audio
+PASS Dev Launcher: mocked subprocess (no real project executed)
+PASS GiaiMaDeKT launcher: rejects wrong EXE (Windows launch untested)
+NOT TESTED: Windows GUI / EXE build; actual GiaiMaDeKT launch; actual Dev Launcher project; Java compilation; Vietnamese OCR; video audio.

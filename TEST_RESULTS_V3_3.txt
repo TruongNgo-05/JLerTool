@@ -1,0 +1,12 @@
+PASS color
+PASS bold
+PASS flattened
+PASS annotation
+PASS underline
+PASS missing
+PASS explicit
+PASS conflict
+PASS inline options
+PASS actual sample: 225/225 questions, labels and explicit answers; 68 image-linked questions, 22 assets; numbered code retained
+
+Regression tests self_test.py, self_test_v2.py, self_test_v3.py passed before final label-color refinement. Windows GUI and executable build not tested.

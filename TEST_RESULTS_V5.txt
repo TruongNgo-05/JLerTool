@@ -1,0 +1,5 @@
+PASS: self_test_v4.py (Word styles, PDF, Excel, BMP, A4, reports, interview review, workspace)
+PASS: self_test_v5.py (URL validation, explicit authorization, clip duration plan, actual FFmpeg 3 clips with durations 2/2/1 seconds, vertical pad export, manifest, mocked downloader)
+PASS: self_test_v5_ui.py (Linux Xvfb, 19 registered tools, 18 embedded screens, mock Quiz launch, favorites and filter)
+PASS: Python 3.8 syntax parse before final small UI edits; Python 3.8 runtime not tested.
+NOT TESTED: real YouTube download, actual Groq requests, microphone and Windows TTS, Windows GUI, Windows PyInstaller build. Existing older test reports are historical only.

@@ -1,0 +1,8 @@
+JLer Toolbox v3.2 — tests on Linux/Python 3.13
+PASS: Python 3.8 syntax check (not runtime).
+PASS: self_test_v3.py (all prior tests, including PDF, Word, Quiz, video, OCR, API, database and dev mock).
+PASS: self_test_interview.py (offline, export, skip, mocked chat API).
+PASS: self_test_interview_ui.py (17 module home, open interview, submit, skip, finish, return).
+PASS: self_test_voice.py (WAV encoding, simulated microphone, mocked Groq HTTP request/response, mocked TTS).
+PASS: self_test_voice_ui.py (mic setup, simulated read, record, confirm upload, mocked transcript, answer submit, next question).
+NOT TESTED: physical mic/speaker, real Groq API, real Windows SAPI/PowerShell, Python 3.8 runtime, Windows packaging. System voices depend on installed SAPI voices. Turn-based voice, not real-time duplex.

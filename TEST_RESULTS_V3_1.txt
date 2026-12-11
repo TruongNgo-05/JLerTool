@@ -1,0 +1,22 @@
+PASS offline: all four roles, eight turns, completion, export and non-overwrite
+PASS skip and early finish
+PASS mocked AI API: payload, structured response, final question, malformed response
+PASS Python 3.8 grammar (not runtime)
+PASS Quiz: CSV/JSON import, repeat export, images ZIP
+PASS PDF: compression and render
+PASS Excel sheet statistics
+PASS Image quality and report
+PASS Duplicate group size
+PASS Disk extension report
+PASS Source ZIP & inventory
+PASS Source ZIP traversal rejection
+PASS Word custom formatting
+PASS Database nullable/schema report
+PASS Docs tree and routes
+PASS Cleaner summary
+PASS API pretty JSON & metrics
+PASS Video 720x1280
+PASS OCR custom PDF DPI
+PASS Dev Maven wrapper (mock)
+PASS Python 3.8 grammar; actual runtime not tested
+PASS Linux GUI: launch 17 module home, open Interview, start, answer, skip, finish and return home
